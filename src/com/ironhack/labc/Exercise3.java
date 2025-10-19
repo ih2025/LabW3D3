@@ -22,7 +22,7 @@ public class Exercise3 {
 
         // Entra en el puesto 2 el personaje X
         guests.add(1, "personaX");
-        System.out.println("After adding personX at position 2: " + guest);
+        System.out.println("After adding personX at position 2: " + guests);
 
         // último se pone enfermo y recomienda PersonY
         int lastIndex = guests.size() -1;
